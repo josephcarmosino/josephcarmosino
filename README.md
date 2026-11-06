@@ -1,8 +1,4 @@
-# 👋 Hi, I'm Joseph Carmosino
-
-## Enterprise IT • Systems Administration • Infrastructure • Software Development
-
-I'm a Computing and Information Technologies student at the Rochester Institute of Technology (RIT) with a passion for enterprise IT, systems administration, infrastructure automation, and building tools that solve real-world problems.
+Hello, there! My name is Joseph! I'm a 4th-year Computing and Information Technologies student at the Rochester Institute of Technology (RIT) with a passion for enterprise IT, systems administration, infrastructure automation, and building tools that solve real-world problems.
 
 Over the past few years, I've gained hands-on experience supporting enterprise environments through my role at RIT's ITS Service Desk and two internships with Sierra Nevada Corporation, where I've worked on endpoint lifecycle management, PowerShell automation, access management, and enterprise infrastructure projects.
 
@@ -10,7 +6,7 @@ Outside of work, I maintain a self-hosted homelab where I experiment with networ
 
 ---
 
-# 🛠️ Technologies
+# Technologies (things I think.. I know)
 
 ### Enterprise IT
 - Active Directory
@@ -33,39 +29,31 @@ Outside of work, I maintain a self-hosted homelab where I experiment with networ
 - DHCP
 - Linux
 
-### Programming & Automation
-- PowerShell
-- Python
-- Bash
-- JavaScript
-- TypeScript
-- Swift
-- SQL
-- REST APIs
-
 ---
 
-# 🚀 Featured Projects
+# Featured Projects
 
-## 🏠 Enterprise Infrastructure Homelab
+## Enterprise Infrastructure Homelab
 
 A continuously evolving self-hosted lab used to build experience with enterprise infrastructure, networking, identity management, and systems administration.
 
-**Technologies**
-- OPNsense
-- Docker
-- Authentik
-- Tailscale
-- NextDNS
-- Raspberry Pi
-- Nginx Proxy Manager
-- Uptime Kuma
-- Trilium
-- Patch Management
+**Technologies (Things in my homelab)**
+- OPNsense (firewall and router for home network, unbound for internal services)
+- NPMPlus (proxy for my internal services)
+- NextDNS (handles DNS for external things)
+- Tailscale (access to internal services off network)
+- Wake on LAN (allows me to turn on machines when off network)
+- Authentik (SSO for all my services)
+- Proxmox (a few VMs... Jellyfin, etc)
+- Arcane (manages my Docker containers on my prod and dev environments)
+- Uptime Kuma (monitors my services)
+- Gotify (notifications)
+- Patchmon (patches my systems automatically)
+- and more.
 
 ---
 
-## 📱 Speedtest Tracker for iOS
+## Speedtest Tracker for iOS
 
 Native iOS client for self-hosted Speedtest Tracker instances.
 
@@ -74,15 +62,13 @@ Native iOS client for self-hosted Speedtest Tracker instances.
 - Browse servers
 - Monitor network performance
 
-📲 App Store:
-https://apps.apple.com/us/app/speedtest-tracker-app/id6755368150
-
-🌐 Support:
-https://josephcarmosino.com/speedtesttrackerapp
+Links:
+- App Store: https://apps.apple.com/us/app/speedtest-tracker-app/id6755368150
+- Support: https://josephcarmosino.com/speedtesttrackerapp
 
 ---
 
-## 🤖 Speedtest Tracker Bot
+## Speedtest Tracker Bot
 
 Discord bot for interacting with Speedtest Tracker through its REST API.
 
@@ -91,41 +77,18 @@ Discord bot for interacting with Speedtest Tracker through its REST API.
 - Display network metrics
 - Self-hosted
 
-GitHub:
-https://github.com/josephistired/SpeedtestTrackerBot
-
-Documentation:
-https://docs.josephcarmosino.com/speedtesttrackerbot
+Links:
+- GitHub: https://github.com/josephistired/SpeedtestTrackerBot
+- Documentation: https://docs.josephcarmosino.com/speedtesttrackerbot
 
 ---
 
-## 📊 SYRCityline Data Explorer
+# Want to contact me or learn more about me?
 
-Discord bot developed for the Syracuse Open Source Collective.
+Website: https://josephcarmosino.com
 
-🏆 Winner of the Syracuse Data Challenge
+Documentation for apps and such: https://docs.josephcarmosino.com
 
----
+LinkedIn: https://linkedin.com/in/josephcarmosino (might as well connect with me)
 
-# 📈 GitHub Statistics
-
-[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=josephistired&rank_icon=percentile&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage,prs_commented,prs_reviewed,issues_commented&show_icons=true&include_all_commits=true&theme=shadow_red)](https://github-stats-extended.vercel.app/api?username=josephistired&rank_icon=percentile&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage,prs_commented,prs_reviewed,issues_commented&show_icons=true&include_all_commits=true&theme=shadow_red)
-
----
-
-# 🌐 Connect With Me
-
-🌍 Website
-https://josephcarmosino.com
-
-📚 Documentation
-https://docs.josephcarmosino.com
-
-📝 Blog
-https://josephcarmosino.com/blog
-
-💼 LinkedIn
-https://linkedin.com/in/josephcarmosino
-
-📧 Email
-jc@josephcarmosino.com
+Email: jc@josephcarmosino.com
