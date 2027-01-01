@@ -1,94 +1,46 @@
-Hello, there! My name is Joseph! I'm a 4th-year Computing and Information Technologies student at the Rochester Institute of Technology (RIT) with a passion for enterprise IT, systems administration, infrastructure automation, and building tools that solve real-world problems.
+# Hi, I'm Joseph Carmosino 👋
 
-Over the past few years, I've gained hands-on experience supporting enterprise environments through my role at RIT's ITS Service Desk and two internships with Sierra Nevada Corporation, where I've worked on endpoint lifecycle management, PowerShell automation, access management, and enterprise infrastructure projects.
+I'm a fourth-year Computing and Information Technologies student at [Rochester Institute of Technology](https://www.rit.edu/) with a focus on systems administration and infrastructure automation.
 
-Outside of work, I maintain a self-hosted homelab where I experiment with networking, identity management, Linux administration, Docker, and infrastructure technologies to continue learning beyond the classroom.
+At RIT's ITS Service Desk and during two internships at Sierra Nevada Corporation, I've worked on endpoint lifecycle management, user access, and PowerShell automation. At home, I run a homelab and build tools that let me check on my network from my iPhone, Apple Watch, or Discord.
 
----
+[Website](https://josephcarmosino.com) · [LinkedIn](https://www.linkedin.com/in/josephcarmosino/) · [Documentation](https://docs.josephcarmosino.com) · [Email](mailto:jc@josephcarmosino.com)
 
-# Technologies (things I think.. I know)
+## Featured projects
 
-### Enterprise IT
-- Active Directory
-- Microsoft Configuration Manager (SCCM)
-- Microsoft Intune
-- Group Policy
-- ServiceNow
-- Quest Active Roles
-- Bitwarden Enterprise
+### Speedtest Tracker App for iPhone and Apple Watch
 
-### Infrastructure & Networking
-- OPNsense
-- Docker
-- Portainer
-- VMware
-- Raspberry Pi
-- Authentik
-- WireGuard
-- DNS
-- DHCP
-- Linux
+I wanted to check my internet connection without opening a web dashboard, so I built a native, unofficial companion app for self-hosted [Speedtest Tracker](https://github.com/alexjustesen/speedtest-tracker) instances.
 
----
+- Start a test from your iPhone or from your Apple Watch through your paired iPhone.
+- Scroll through up to 100 tests and compare two results to see how speed, ping, jitter, and packet loss changed.
+- Filter results by health, review statistics for a custom date range, and export results as CSV.
+- Search for servers by name, location, host, or ID and save a favorite.
+- Check your latest result from a Home Screen widget or your watch.
 
-# Featured Projects
+[App Store](https://apps.apple.com/us/app/speedtest-tracker-app/id6755368150) · [Documentation](https://docs.josephcarmosino.com/speedtesttrackerapp) · [Support](https://josephcarmosino.com/speedtesttrackerapp)
 
-## Enterprise Infrastructure Homelab
+### Speedtest Tracker Bot for Discord
 
-A continuously evolving self-hosted lab used to build experience with enterprise infrastructure, networking, identity management, and systems administration.
+I built a self-hosted Discord bot that connects to the Speedtest Tracker REST API. Use `/latest` to check the last test, `/stats` to see trends, or `/result` to look up a specific test. You can also browse servers with `/servers` and start a test with `/run`.
 
-**Technologies (Things in my homelab)**
-- OPNsense (firewall and router for home network, unbound for internal services)
-- NPMPlus (proxy for my internal services)
-- NextDNS (handles DNS for external things)
-- Tailscale (access to internal services off network)
-- Wake on LAN (allows me to turn on machines when off network)
-- Authentik (SSO for all my services)
-- Proxmox (a few VMs... Jellyfin, etc)
-- Arcane (manages my Docker containers on my prod and dev environments)
-- Uptime Kuma (monitors my services)
-- Gotify (notifications)
-- Patchmon (patches my systems automatically)
-- and more.
+[GitHub](https://github.com/josephcarmosino/SpeedtestTrackerBot) · [Documentation](https://docs.josephcarmosino.com/speedtesttrackerbot)
 
----
+### My homelab
 
-## Speedtest Tracker for iOS
+My homelab doubles as my home network. It's where I practice Linux administration, manage access to self-hosted services, and test changes across development and production environments.
 
-Native iOS client for self-hosted Speedtest Tracker instances.
+| Area | How I use it |
+| --- | --- |
+| Networking | OPNsense handles routing and firewall rules. I use Unbound for internal DNS and NextDNS for external lookups. |
+| Remote access | Tailscale lets me reach internal services away from home, and Wake-on-LAN lets me power on machines remotely. |
+| Identity and web access | I use Authentik for single sign-on and NPMplus as a reverse proxy for internal services. |
+| Virtualization and containers | I run virtual machines on Proxmox VE, host services like Jellyfin, and manage Docker containers with Arcane. |
+| Monitoring and maintenance | Uptime Kuma checks service availability, Gotify delivers notifications, and PatchMon helps me manage system updates. |
 
-- View historical speed test data
-- Execute speed tests remotely
-- Browse servers
-- Monitor network performance
+## Technologies I work with
 
-Links:
-- App Store: https://apps.apple.com/us/app/speedtest-tracker-app/id6755368150
-- Support: https://josephcarmosino.com/speedtesttrackerapp
-
----
-
-## Speedtest Tracker Bot
-
-Discord bot for interacting with Speedtest Tracker through its REST API.
-
-- Execute tests
-- View statistics
-- Display network metrics
-- Self-hosted
-
-Links:
-- GitHub: https://github.com/josephistired/SpeedtestTrackerBot
-- Documentation: https://docs.josephcarmosino.com/speedtesttrackerbot
-
----
-
-# Want to contact me or learn more about me?
-
-Website: https://josephcarmosino.com
-
-Documentation for apps and such: https://docs.josephcarmosino.com
-
-LinkedIn: https://linkedin.com/in/josephcarmosino (might as well connect with me)
-
-Email: jc@josephcarmosino.com
+- **Endpoint management and support** · Microsoft Intune, Microsoft Configuration Manager (SCCM), Group Policy, ServiceNow
+- **Identity and access** · Active Directory, Quest Active Roles, Bitwarden Enterprise, Authentik
+- **Systems and automation** · PowerShell, Linux, VMware, Proxmox VE, Docker, Portainer, Raspberry Pi
+- **Networking** · OPNsense, WireGuard, Tailscale, DNS, DHCP
