@@ -36,11 +36,11 @@ My homelab doubles as my home network. It's where I practice Linux administratio
 | Remote access | Tailscale lets me reach internal services away from home, and Wake-on-LAN lets me power on machines remotely. |
 | Identity and web access | I use Authentik for single sign-on and NPMplus as a reverse proxy for internal services. |
 | Virtualization and containers | I run virtual machines on Proxmox VE, host services like Jellyfin, and manage Docker containers with Arcane. |
-| Monitoring and maintenance | Uptime Kuma checks service availability, Gotify delivers notifications, and PatchMon helps me manage system updates. |
+| Monitoring and maintenance | Uptime Kuma checks service availability, ntfy delivers notifications, and PatchMon helps me manage system updates. |
 
 ## Technologies I work with
 
 - **Endpoint management and support** · Microsoft Intune, Microsoft Configuration Manager (SCCM), Group Policy, ServiceNow
 - **Identity and access** · Active Directory, Quest Active Roles, Bitwarden Enterprise, Authentik
 - **Systems and automation** · PowerShell, Linux, VMware, Proxmox VE, Docker, Portainer, Raspberry Pi
-- **Networking** · OPNsense, WireGuard, Tailscale, DNS, DHCP
+- **Networking** · OPNsense, Tailscale, DNS, DHCP
